@@ -8,4 +8,4 @@ I am learning Git practically.
 
 I am learning Git branching.
 
-I am learning Git from the main branch.
+I am learning Git from both branches.
